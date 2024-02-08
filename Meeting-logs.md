@@ -17,4 +17,38 @@ Created team gmail and team Github.
 Familiarize with each team member	 
 Learning who's good at doing what.	 
 Vague idea of who will have what role in the team.	 
+
+
+
+
+### CrazyRussianComrades_Sprint1_Meeting2_2_Feb_2024 ### 
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	 
+
+Meeting duration: 2 hr
+
+Meeting details: 
+
+Begin sprint 1	2hr
+Learn how to do a web app using git	 
+Learn how to make a car rental using Youtube	 
+Get Familiar with React Get Familiar with Javascript	 
+Understand Git and how to use it	 
+Create the wiki and subfolders Brainstorm	
+
+
+
+
+
+
+
+ 
+
  
