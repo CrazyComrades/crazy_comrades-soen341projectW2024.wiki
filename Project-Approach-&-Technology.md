@@ -1,4 +1,3 @@
-Welcome to the crazy_comrades-soen341projectW2024 wiki!
 ## 1. Project Overview
  
  ### 1.1 Project Objectives
