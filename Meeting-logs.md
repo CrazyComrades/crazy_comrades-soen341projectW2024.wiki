@@ -36,7 +36,7 @@ Meeting duration: 2 hr
 
 Meeting details: 
 
-Begin sprint 1	2hr
+Begin sprint 1
 Learn how to do a web app using git	 
 Learn how to make a car rental using Youtube	 
 Get Familiar with React Get Familiar with Javascript	 
