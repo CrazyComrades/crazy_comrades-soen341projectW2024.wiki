@@ -1,16 +1,31 @@
 Welcome to the crazy_comrades-soen341projectW2024 wiki!
- 1. Project Overview
+## 1. Project Overview
  
- 1.1 Project Objectives
-- Clearly define the goals and objectives of the project.
+ ### 1.1 Project Objectives
+
+This project as for goal to build a car rental application that will be both efficient and well designed for customers and car rental agency. This web application will serve as a platform for customers to be able to browse available vehicles and book a reservation over a determined time frame. It will also allow customer service representative to use these platforms to manage these reservations from the check-in to check-out.
  
- 1.2 Scope
-- Outline the scope of the project, including key features and
-functionalities.
+ ### 1.2 Scope
+
+This project is addressed for vehicle rental agencies in densely populated urban centers, that can also be popular tourist destinations. The key features and functionalities for users of this app will include :
+* Browse available vehicles with or without filters
+* Book a reservation for a vehicle fully online
+* Modify and/or cancel a reservation 
+* Find the nearest branch based on postal code
+* Vehicle review system to improve experience for each customers
+
+From the agency point-of-view, they will have the possibility to access the reservations made by clients online and by their customer service agents,they will also have the ability to manage the cars in the database and finally, they will have access to user accounts.
+
  
- 1.3 Target Audience
-- Identify the intended users and their needs.
- 
+ ### 1.3 Target Audience
+ The targeted users needs to be in possession of a **valid driving license** and be at least **18 years old**.
+ The targeted audience includes individuals that needs to :
+  * travel a long distance with an adapted vehicle for the road
+  * move around in a city while they are visiting
+  * move out of their apartment 
+  * move furniture that do not fit a regular car
+and many more needs that require transit that could not be fulfilled by their current means of transportation.
+
  2. Project Approach
  
  2.1 Development Methodology
