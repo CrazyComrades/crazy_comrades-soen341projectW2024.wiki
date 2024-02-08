@@ -1,4 +1,4 @@
-### First Meeting ### 
+### CrazyRussianComrades_Sprint1_Meeting1_26_Jan_2024 ### 
 
 Attendees + Student ID: 
 
