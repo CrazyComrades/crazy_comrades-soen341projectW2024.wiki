@@ -45,6 +45,22 @@ Create the wiki and subfolders Brainstorm
 
 
 
+### CrazyRussianComrades_Sprint1_Meeting3_9_Feb_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	 
+
+Meeting duration: 2 hr
+
+Meeting Details:
+
+Demo to TA the Sprint 1. Continue working on Team GitHub page and repositories.
 
 
 
