@@ -51,8 +51,7 @@ The estimated timeline and milestones for the project are given below in 4 diffe
 > * TBD
 
  ### 2.3 Collaboration and Communication
-- Define communication channels and collaboration tools for the
-project team.
+The main channel of communication for the team is located in discord where we plan out meetings, discuss changes and improvements. The result of these meetings will be described and written in the wiki. We will also use the Projects tab, to assign issues to collaborators and we will also comment on every changes/commit that has been done in GitHub. This will allow to keep a tab on which individuals contributed to each issues.
  
  ## 3. Technology Stack
  
