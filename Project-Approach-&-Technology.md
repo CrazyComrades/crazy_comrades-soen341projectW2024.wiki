@@ -68,13 +68,11 @@ scalability, and ease of integration.
 - Qualitative Assessment:
   - Flask is renowned for its minimalism and simplicity. This makes it an excellent choice for microservices, quick development, and small to medium-sized projects. Flask gives developers the freedom to select the tools, libraries, and extensions that they want. The web application can be developed in any way they wish. Because of Flask's vibrant development community, there are a ton of tools, guides, and extensions available to assist the developer.
   
-- Flask has a lack of Built-in Features. Flask's minimalism is a pro for some, but it can be a con for others who need more built-in features, which are available in other frameworks like Django.
+  - Flask has a lack of Built-in Features. Flask's minimalism is a pro for some, but it can be a con for others who need more built-in features, which are available in other frameworks like Django.
 As Flask projects grow in complexity and size, Flask may require more manual configuration and effort to manage.
 Security and Authentication: Flask provides the tools to build secure applications, but it places a significant amount of responsibility on the developer to implement security features correctly.
-
-  - Use Cases
+  -  Flask builds various types of web applications, including blogs, e-commerce sites, social media platforms, and more. Its simplicity and flexibility make it suitable for both small projects and larger, more complex applications.
  
-
  
 ### 3.2 Frontend Frameworks
  
