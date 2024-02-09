@@ -66,7 +66,7 @@ Flask is part of the categories of the micro-framework. They are frameworks with
 - As beginners in web development, we wanted to have a web application development framework that is straightforward to use and understand, and we found that Flask provides handy documentation and a supportive community, and a minimalistic core since it equips developers with the necessary components without the excess baggage that often plagues larger frameworks, which makes the codebase more comprehensive, and we’ve found that flask facilitates for the user to customize the code as per his requirements.
 scalability, and ease of integration.
 - Qualitative Assessment:
-  - Strengths
+  - Flask is renowned for its minimalism and simplicity. This makes it an excellent choice for microservices, quick development, and small to medium-sized projects. Flask gives developers the freedom to select the tools, libraries, and extensions that they want. The web application can be developed in any way they wish. Because of Flask's vibrant development community, there are a ton of tools, guides, and extensions available to assist the developer.
   - Weaknesses
   - Use Cases
  
