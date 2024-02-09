@@ -63,8 +63,7 @@ Flask is a back-end framework. It provides the programmer with tools, libraries,
 Flask is part of the categories of the micro-framework. They are frameworks with little or no dependencies to external libraries making the framework lighter, but on the other hand, the programmer has to do more work by himself.
 
 - Rationale:
-  - Justification for choosing Framework A.
-  - Consider factors such as community support,
+- As beginners in web development, we wanted to have a web application development framework that is straightforward to use and understand, and we found that Flask provides handy documentation and a supportive community, and a minimalistic core since it equips developers with the necessary components without the excess baggage that often plagues larger frameworks, which makes the codebase more comprehensive, and we’ve found that flask facilitates for the user to customize the code as per his requirements.
 scalability, and ease of integration.
 - Qualitative Assessment:
   - Strengths
