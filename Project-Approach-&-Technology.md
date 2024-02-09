@@ -39,12 +39,16 @@ The estimated timeline and milestones for the project are given below in 4 diffe
 > * Find the technological approach in terms of frameworks and programming language
 > * Prepare the user stories and break them in tasks
 > * Task assignments for the team and prepare meeting environment
+> * Planning for the next sprint
 
 #### Sprint 2:
+> * TBD
 
 #### Sprint 3:
+> * TBD
 
 #### Sprint 4:
+> * TBD
 
  ### 2.3 Collaboration and Communication
 - Define communication channels and collaboration tools for the
