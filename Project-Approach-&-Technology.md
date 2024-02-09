@@ -57,8 +57,11 @@ The main channel of communication for the team is located in discord where we pl
  
  ### 3.1 Backend Frameworks
  
- #### 3.1.1 Framework A
-- Description: Brief overview of Framework A.
+ #### 3.1.1 Flask
+- Description:
+Flask is a back-end framework. It provides the programmer with tools, libraries, and technologies that allow him to build a web application. This web application can be some web pages, a blog, a wiki, or go as big as a web-based calendar application or a commercial website.
+Flask is part of the categories of the micro-framework. They are frameworks with little or no dependencies to external libraries making the framework lighter, but on the other hand, the programmer has to do more work by himself.
+
 - Rationale:
   - Justification for choosing Framework A.
   - Consider factors such as community support,
@@ -68,31 +71,11 @@ scalability, and ease of integration.
   - Weaknesses
   - Use Cases
  
- #### 3.1.2 Framework B
-- Description: Brief overview of Framework B.
-- Rationale:
-  - Justification for choosing Framework B.
-  - Consider factors such as performance, security, and
-maintenance.
-- Qualitative Assessment:
-  - Strengths
-  - Weaknesses
-  - Use Cases
- 
-#### 3.1.3 Framework C
-- Description: Brief overview of Framework C.
-- Rationale:
-  - Justification for choosing Framework C.
-  - Consider factors such as community support, learning
-curve, and extensibility.
-- Qualitative Assessment:
-  - Strengths
-  - Weaknesses
-  - Use Cases
+
  
 ### 3.2 Frontend Frameworks
  
-#### 3.2.1 Framework X
+#### 3.2.1 HTML
 - Description: Brief overview of Framework X.
 - Rationale:
   - Justification for choosing Framework X.
@@ -103,7 +86,7 @@ capabilities, responsiveness, and cross-browser compatibility.
   - Weaknesses
   - Use Cases
  
-#### 3.2.2 Framework Y
+#### 3.2.2 Bootstrap
 - Description: Brief overview of Framework Y.
 - Rationale:
   - Justification for choosing Framework Y.
@@ -114,16 +97,7 @@ and community support.
   - Weaknesses
   - Use Cases
  
-#### 3.2.3 Framework Z
-- Description: Brief overview of Framework Z.
-- Rationale:
-  - Justification for choosing Framework Z.
-  - Consider factors such as ease of integration,
-component libraries, and developer experience.
-- Qualitative Assessment:
-  - Strengths
-  - Weaknesses
-  - Use Cases
+
  
 ## 4. Integration and Interoperability
  
