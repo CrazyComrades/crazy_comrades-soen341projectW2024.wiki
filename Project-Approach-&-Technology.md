@@ -28,8 +28,7 @@ and many more needs that require transit that could not be fulfilled by their cu
  ## 2. Project Approach
  
  ### 2.1 Development Methodology
-- Choose a development methodology (e.g., Agile, Waterfall) and
-justify the selection based on project requirements.
+The method chosen for the development of the software is Agile. It aligns with our project requirements since it allows for iterative development that will be separated in 4 different sprints, allowing us to improve our project based on feedback. It also allow us a close-collaboration between the contributors due to the regular meetings and the planning of the sprints, making communication a lot easier. They represent the main reasons why we believe that this methodology will allow us to be more efficient.
  
  ### 2.2 Project Timeline
 - Create a high-level timeline outlining major milestones and
