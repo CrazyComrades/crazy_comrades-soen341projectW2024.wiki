@@ -31,9 +31,21 @@ and many more needs that require transit that could not be fulfilled by their cu
 The method chosen for the development of the software is Agile. It aligns with our project requirements since it allows for iterative development that will be separated in 4 different sprints, allowing us to improve our project based on feedback. It also allow us a close-collaboration between the contributors due to the regular meetings and the planning of the sprints, making communication a lot easier. They represent the main reasons why we believe that this methodology will allow us to be more efficient.
  
  ### 2.2 Project Timeline
-- Create a high-level timeline outlining major milestones and
-deadlines.
- 
+The estimated timeline and milestones for the project are given below in 4 different sprints across the semester.
+***
+
+#### Sprint 1:
+> * Set up the GitHub repository and the documentation 
+> * Find the technological approach in terms of frameworks and programming language
+> * Prepare the user stories and break them in tasks
+> * Task assignments for the team and prepare meeting environment
+
+#### Sprint 2:
+
+#### Sprint 3:
+
+#### Sprint 4:
+
  ### 2.3 Collaboration and Communication
 - Define communication channels and collaboration tools for the
 project team.
@@ -42,7 +54,7 @@ project team.
  
  ### 3.1 Backend Frameworks
  
- ### 3.1.1 Framework A
+ #### 3.1.1 Framework A
 - Description: Brief overview of Framework A.
 - Rationale:
   - Justification for choosing Framework A.
@@ -53,7 +65,7 @@ scalability, and ease of integration.
   - Weaknesses
   - Use Cases
  
- ### 3.1.2 Framework B
+ #### 3.1.2 Framework B
 - Description: Brief overview of Framework B.
 - Rationale:
   - Justification for choosing Framework B.
@@ -64,7 +76,7 @@ maintenance.
   - Weaknesses
   - Use Cases
  
-### 3.1.3 Framework C
+#### 3.1.3 Framework C
 - Description: Brief overview of Framework C.
 - Rationale:
   - Justification for choosing Framework C.
@@ -77,7 +89,7 @@ curve, and extensibility.
  
 ### 3.2 Frontend Frameworks
  
-### 3.2.1 Framework X
+#### 3.2.1 Framework X
 - Description: Brief overview of Framework X.
 - Rationale:
   - Justification for choosing Framework X.
@@ -88,7 +100,7 @@ capabilities, responsiveness, and cross-browser compatibility.
   - Weaknesses
   - Use Cases
  
-### 3.2.2 Framework Y
+#### 3.2.2 Framework Y
 - Description: Brief overview of Framework Y.
 - Rationale:
   - Justification for choosing Framework Y.
@@ -99,7 +111,7 @@ and community support.
   - Weaknesses
   - Use Cases
  
-### 3.2.3 Framework Z
+#### 3.2.3 Framework Z
 - Description: Brief overview of Framework Z.
 - Rationale:
   - Justification for choosing Framework Z.
