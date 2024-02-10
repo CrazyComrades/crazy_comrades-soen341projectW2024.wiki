@@ -84,44 +84,40 @@ Security and Authentication: Flask provides the tools to build secure applicatio
 - Rationale:
   - We chose HTML because Its basic tag-based structure helps web designers create awesome and interactive web pages that can be used to attract customers and readers to the car rental website. Users tend to learn the concepts and implement tags faster and easier. If you compare with the features offered by HTML5, there are many features such as video, audio, and multimedia, that you can use and implement for creating awesome websites for anyone. They provide also interactivity that can be added to static web pages thereby making them dynamic.
 - Qualitative Assessment:
- - Strengths: 
-  - Ease of use: HTML is easy to learn and understand, especially for beginners. Its syntax is straightforward and uses simple tags to define the structure and content of a web page. This makes it accessible to individuals who are new to coding or web development. Since HTML has a simple structure, regular practice enables coders to easily write the HTML code.
-  - Compatibility with different web browsers and devices: HTML is a standard markup language that is supported by all major browsers, including Chrome, Firefox, Safari, and Internet Explorer. This ensures that web pages created using HTML can be accessed and displayed correctly across various platforms, such as desktop computers, laptops, tablets, and smartphones.
- - Weaknesses
-  - Lengthy code: Even for simple web pages, a lot of code needs to be written. Also, lengthy code produces complexity for the development team. To overcome this issue, we can use templates for basic web pages.
-  - Not suitable for complex programming tasks: HTML is not a programming language. It is a markup language used for defining the structure and presentation of web content. This means that HTML cannot perform calculations, handle data manipulation, or implement complex logic like programming languages such as JavaScript or Python. As a result, developers often need to use additional programming languages or frameworks to achieve more advanced functionality on their websites.
- - Use Cases
-  - HTML has multiple use cases. It is used in web page development, where different websites we see on the internet are regularly written in some form of HTML code. Navigating between web pages, responsive designs, storage functions in the browser, data entry support, the creation of web documents, game development, and offline web applications.
+  - Strengths: 
+    - Ease of use: HTML is easy to learn and understand, especially for beginners. Its syntax is straightforward and uses simple tags to define the structure and content of a web page. This makes it accessible to individuals who are new to coding or web development. Since HTML has a simple structure, regular practice enables coders to easily write the HTML code.
+    - Compatibility with different web browsers and devices: HTML is a standard markup language that is supported by all major browsers, including Chrome, Firefox, Safari, and Internet Explorer. This ensures that web pages created using HTML can be accessed and displayed correctly across various platforms, such as desktop computers, laptops, tablets, and smartphones.
+  - Weaknesses
+    - Lengthy code: Even for simple web pages, a lot of code needs to be written. Also, lengthy code produces complexity for the development team. To overcome this issue, we can use templates for basic web pages.
+    - Not suitable for complex programming tasks: HTML is not a programming language. It is a markup language used for defining the structure and presentation of web content. This means that HTML cannot perform calculations, handle data manipulation, or implement complex logic like programming languages such as JavaScript or Python. As a result, developers often need to use additional programming languages or frameworks to achieve more advanced functionality on their websites.
+  - Use Cases
+    - HTML has multiple use cases. It is used in web page development, where different websites we see on the internet are regularly written in some form of HTML code. Navigating between web pages, responsive designs, storage functions in the browser, data entry support, the creation of web documents, game development, and offline web applications.
  
 #### 3.2.2 Bootstrap
 - Description: 
- - Bootstrap is a free, open source front-end development framework for the creation of websites and web apps. Designed to enable responsive development of mobile-first websites, Bootstrap provides a collection of syntax for template designs.
+  - Bootstrap is a free, open source front-end development framework for the creation of websites and web apps. Designed to enable responsive development of mobile-first websites, Bootstrap provides a collection of syntax for template designs.
 As a framework, Bootstrap includes the basics for responsive web development, so developers only need to insert the code into a pre-defined grid system. The Bootstrap framework is built on Hypertext Markup Language (HTML), cascading style sheets (CSS) and JavaScript. Web developers using Bootstrap can build websites much faster without spending time worrying about basic commands and functions.
 
 - Rationale:
   - We chose Bootstrap since it enables designers and developers to build completely responsive websites quickly. Since we are bound to an extremely confined timeline of few months to build a web application or a mobile application, we can easily take advantage of the Bootstrap framework and nail our project effortlessly. It is due to the ready-made blocks which are built ready for us to use them. We do not have to start everything from scratch and can modify certain elements to make them unique with the inputs.
 - Qualitative Assessment:
- - Strengths: 
-  - One of the most notable advantages of Bootstrap is its inclusion of major components. Essentials like dropdown menus, navigation bars, forms, and progress bars are pre-designed and ready for use. You don't need to build these elements from scratch; instead, you can simply drop them into your project, saving you valuable time and effort.
-  - In terms of the underlying technology, Bootstrap leverages JavaScript and CSS, two of the most widely used programming and markup languages in the world.
-  - Bootstrap boasts a thriving community. Countless developers and enthusiasts are constantly working to enhance Bootstrap and offer support to fellow users. This means you can find answers to your questions, access resources, and stay up-to-date with the latest developments within the Bootstrap ecosystem.
- - Weaknesses:
-  - The first Cons is that Bootstrap assumes a basic knowledge of coding. If the developer is completely new to coding, Bootstrap might feel like a maze with no clear path.
-  - Another challenge with Bootstrap is its naming scheme, which can be perplexing. To effectively utilize Bootstrap, the developer needs to invest time upfront to learn its components and classes.
-  - Using Bootstrap involves extensive documentation reading because there's no inherent way to deduce what's available or how it's named. The learning curve might be steeper for newcomers to web development.
+  - Strengths: 
+    - One of the most notable advantages of Bootstrap is its inclusion of major components. Essentials like dropdown menus, navigation bars, forms, and progress bars are pre-designed and ready for use. You don't need to build these elements from scratch; instead, you can simply drop them into your project, saving you valuable time and effort.
+    - In terms of the underlying technology, Bootstrap leverages JavaScript and CSS, two of the most widely used programming and markup languages in the world.
+    - Bootstrap boasts a thriving community. Countless developers and enthusiasts are constantly working to enhance Bootstrap and offer support to fellow users. This means you can find answers to your questions, access resources, and stay up-to-date with the latest developments within the Bootstrap ecosystem.
+  - Weaknesses:
+    - The first Cons is that Bootstrap assumes a basic knowledge of coding. If the developer is completely new to coding, Bootstrap might feel like a maze with no clear path.
+    - Another challenge with Bootstrap is its naming scheme, which can be perplexing. To effectively utilize Bootstrap, the developer needs to invest time upfront to learn its components and classes.
+    - Using Bootstrap involves extensive documentation reading because there's no inherent way to deduce what's available or how it's named. The learning curve might be steeper for newcomers to web development.
  - Use cases:
-  - Bootstrap enables designers and developers to build completely responsive websites quickly. 
+    - Bootstrap enables designers and developers to build completely responsive websites quickly. 
  
-## 4. Integration and Interoperability
+## 4. Integration 
  
 ### 4.1 Backend-Frontend Integration
-- Outline the strategy for integrating the chosen backend and
-frontend technologies.
+- For a given API endpoint that we want to produce an HTML output, E.g a proper user interface or a form, we can attach template files written in HTML to pose as the return value of the given url path such as home.html. To do so, we need to import the render_template dependency, so then we can return the user-created page depending on the API endpoint by specifying the HTML template source folder like template_folder="templates".
  
-### 4.2 Third-Party Services
-- Identify any third-party services or APIs that will be
-integrated into the project.
- 
+
 ## 5. Security Considerations
  
 **- Backend Security Considerations:**
