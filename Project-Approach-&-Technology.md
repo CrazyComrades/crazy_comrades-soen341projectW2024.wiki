@@ -91,17 +91,17 @@ Security and Authentication: Flask provides the tools to build secure applicatio
   - HTML has multiple use cases. It is used in web page development, where different websites we see on the internet are regularly written in some form of HTML code. Navigating between web pages, responsive designs, storage functions in the browser, data entry support, the creation of web documents, game development, and offline web applications.
  
 #### 3.2.2 Bootstrap
-- Description: Brief overview of Framework Y.
+- Description: 
+ -Bootstrap is a free, open source front-end development framework for the creation of websites and web apps. Designed to enable responsive development of mobile-first websites, Bootstrap provides a collection of syntax for template designs.
+As a framework, Bootstrap includes the basics for responsive web development, so developers only need to insert the code into a pre-defined grid system. The Bootstrap framework is built on Hypertext Markup Language (HTML), cascading style sheets (CSS) and JavaScript. Web developers using Bootstrap can build websites much faster without spending time worrying about basic commands and functions.
+
 - Rationale:
-  - Justification for choosing Framework Y.
-  - Consider factors such as modularity, performance,
-and community support.
+  - We chose Bootstrap since it enables designers and developers to build completely responsive websites quickly. Since we are bound to an extremely confined timeline of few months to build a web application or a mobile application, we can easily take advantage of the Bootstrap framework and nail our project effortlessly. It is due to the ready-made blocks which are built ready for us to use them. We do not have to start everything from scratch and can modify certain elements to make them unique with the inputs.
 - Qualitative Assessment:
-  
-  
-  - Weaknesses
-  - Use Cases
- 
+  - One of the most notable advantages of Bootstrap is its inclusion of major components. Essentials like dropdown menus, navigation bars, forms, and progress bars are pre-designed and ready for use. You don't need to build these elements from scratch; instead, you can simply drop them into your project, saving you valuable time and effort.
+  - In terms of the underlying technology, Bootstrap leverages JavaScript and CSS, two of the most widely used programming and markup languages in the world.
+  - Bootstrap boasts a thriving community. Countless developers and enthusiasts are constantly working to enhance Bootstrap and offer support to fellow users. This means you can find answers to your questions, access resources, and stay up-to-date with the latest developments within the Bootstrap ecosystem.
+
 
  
 ## 4. Integration and Interoperability
