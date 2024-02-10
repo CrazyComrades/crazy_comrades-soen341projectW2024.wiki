@@ -73,7 +73,7 @@ scalability, and ease of integration.
 As Flask projects grow in complexity and size, Flask may require more manual configuration and effort to manage.
 Security and Authentication: Flask provides the tools to build secure applications, but it places a significant amount of responsibility on the developer to implement security features correctly.
  - Use cases
-  -  Flask builds various types of web applications, including blogs, e-commerce sites, social media platforms, and more. Its simplicity and flexibility make it suitable for both small projects and larger, more complex applications.
+  - Flask builds various types of web applications, including blogs, e-commerce sites, social media platforms, and more. Its simplicity and flexibility make it suitable for both small projects and larger, more complex applications.
  
  
 ### 3.2 Frontend Frameworks
