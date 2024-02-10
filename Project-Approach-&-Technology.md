@@ -77,13 +77,13 @@ Security and Authentication: Flask provides the tools to build secure applicatio
 ### 3.2 Frontend Frameworks
  
 #### 3.2.1 HTML
-- Description: Brief overview of Framework X.
+- Description: 
+  -HyperText Markup Language (HTML) is the set of markup symbols or codes inserted into a file intended for display on the Internet. The markup tells web browsers how to display a web page's words and images. Each individual piece markup code (which would fall between "<" and ">" characters) is referred to as an element, though many people also refer to it as a tag. Some elements come in pairs that indicate when some display effect is to begin and when it is to end.
 - Rationale:
-  - Justification for choosing Framework X.
-  - Consider factors such as user interface
-capabilities, responsiveness, and cross-browser compatibility.
+  - We chose HTML because Its basic tag-based structure helps web designers create awesome and interactive web pages that can be used to attract customers and readers to the car rental website. Users tend to learn the concepts and implement tags faster and easier. If you compare with the features offered by HTML5, there are many features such as video, audio, and multimedia, that you can use and implement for creating awesome websites for anyone. They provide also interactivity that can be added to static web pages thereby making them dynamic.
 - Qualitative Assessment:
-  - Strengths
+  - Ease of use: HTML is easy to learn and understand, especially for beginners. Its syntax is straightforward and uses simple tags to define the structure and content of a web page. This makes it accessible to individuals who are new to coding or web development. Since HTML has a simple structure, regular practice enables coders to easily write the HTML code.
+  - Compatibility with different web browsers and devices: HTML is a standard markup language that is supported by all major browsers, including Chrome, Firefox, Safari, and Internet Explorer. This ensures that web pages created using HTML can be accessed and displayed correctly across various platforms, such as desktop computers, laptops, tablets, and smartphones. 
   - Weaknesses
   - Use Cases
  
@@ -94,7 +94,8 @@ capabilities, responsiveness, and cross-browser compatibility.
   - Consider factors such as modularity, performance,
 and community support.
 - Qualitative Assessment:
-  - Strengths
+  
+  
   - Weaknesses
   - Use Cases
  
