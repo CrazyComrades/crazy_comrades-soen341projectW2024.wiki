@@ -83,9 +83,12 @@ Security and Authentication: Flask provides the tools to build secure applicatio
   - We chose HTML because Its basic tag-based structure helps web designers create awesome and interactive web pages that can be used to attract customers and readers to the car rental website. Users tend to learn the concepts and implement tags faster and easier. If you compare with the features offered by HTML5, there are many features such as video, audio, and multimedia, that you can use and implement for creating awesome websites for anyone. They provide also interactivity that can be added to static web pages thereby making them dynamic.
 - Qualitative Assessment:
   - Ease of use: HTML is easy to learn and understand, especially for beginners. Its syntax is straightforward and uses simple tags to define the structure and content of a web page. This makes it accessible to individuals who are new to coding or web development. Since HTML has a simple structure, regular practice enables coders to easily write the HTML code.
-  - Compatibility with different web browsers and devices: HTML is a standard markup language that is supported by all major browsers, including Chrome, Firefox, Safari, and Internet Explorer. This ensures that web pages created using HTML can be accessed and displayed correctly across various platforms, such as desktop computers, laptops, tablets, and smartphones. 
-  - Weaknesses
-  - Use Cases
+  - Compatibility with different web browsers and devices: HTML is a standard markup language that is supported by all major browsers, including Chrome, Firefox, Safari, and Internet Explorer. This ensures that web pages created using HTML can be accessed and displayed correctly across various platforms, such as desktop computers, laptops, tablets, and smartphones.
+ 
+  - Lengthy code: Even for simple web pages, a lot of code needs to be written. Also, lengthy code produces complexity for the development team. To overcome this issue, we can use templates for basic web pages.
+  - Not suitable for complex programming tasks: HTML is not a programming language. It is a markup language used for defining the structure and presentation of web content. This means that HTML cannot perform calculations, handle data manipulation, or implement complex logic like programming languages such as JavaScript or Python. As a result, developers often need to use additional programming languages or frameworks to achieve more advanced functionality on their websites.
+
+  - HTML has multiple use cases. It is used in web page development, where different websites we see on the internet are regularly written in some form of HTML code. Navigating between web pages, responsive designs, storage functions in the browser, data entry support, the creation of web documents, game development, and offline web applications.
  
 #### 3.2.2 Bootstrap
 - Description: Brief overview of Framework Y.
