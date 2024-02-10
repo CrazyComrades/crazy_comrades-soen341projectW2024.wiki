@@ -59,11 +59,11 @@ The main channel of communication for the team is located in discord where we pl
  
  #### 3.1.1 Flask
 - Description:
-Flask is a back-end framework. It provides the programmer with tools, libraries, and technologies that allow him to build a web application. This web application can be some web pages, a blog, a wiki, or go as big as a web-based calendar application or a commercial website.
+  - Flask is a back-end framework. It provides the programmer with tools, libraries, and technologies that allow him to build a web application. This web application can be some web pages, a blog, a wiki, or go as big as a web-based calendar application or a commercial website.
 Flask is part of the categories of the micro-framework. They are frameworks with little or no dependencies to external libraries making the framework lighter, but on the other hand, the programmer has to do more work by himself.
 
 - Rationale:
-- As beginners in web development, we wanted to have a web application development framework that is straightforward to use and understand, and we found that Flask provides handy documentation and a supportive community, and a minimalistic core since it equips developers with the necessary components without the excess baggage that often plagues larger frameworks, which makes the codebase more comprehensive, and we’ve found that flask facilitates for the user to customize the code as per his requirements.
+  - As beginners in web development, we wanted to have a web application development framework that is straightforward to use and understand, and we found that Flask provides handy documentation and a supportive community, and a minimalistic core since it equips developers with the necessary components without the excess baggage that often plagues larger frameworks, which makes the codebase more comprehensive, and we’ve found that flask facilitates for the user to customize the code as per his requirements.
 scalability, and ease of integration.
 - Qualitative Assessment:
   - Flask is renowned for its minimalism and simplicity. This makes it an excellent choice for microservices, quick development, and small to medium-sized projects. Flask gives developers the freedom to select the tools, libraries, and extensions that they want. The web application can be developed in any way they wish. Because of Flask's vibrant development community, there are a ton of tools, guides, and extensions available to assist the developer.
@@ -78,7 +78,7 @@ Security and Authentication: Flask provides the tools to build secure applicatio
  
 #### 3.2.1 HTML
 - Description: 
-  -HyperText Markup Language (HTML) is the set of markup symbols or codes inserted into a file intended for display on the Internet. The markup tells web browsers how to display a web page's words and images. Each individual piece markup code (which would fall between "<" and ">" characters) is referred to as an element, though many people also refer to it as a tag. Some elements come in pairs that indicate when some display effect is to begin and when it is to end.
+  - HyperText Markup Language (HTML) is the set of markup symbols or codes inserted into a file intended for display on the Internet. The markup tells web browsers how to display a web page's words and images. Each individual piece markup code (which would fall between "<" and ">" characters) is referred to as an element, though many people also refer to it as a tag. Some elements come in pairs that indicate when some display effect is to begin and when it is to end.
 - Rationale:
   - We chose HTML because Its basic tag-based structure helps web designers create awesome and interactive web pages that can be used to attract customers and readers to the car rental website. Users tend to learn the concepts and implement tags faster and easier. If you compare with the features offered by HTML5, there are many features such as video, audio, and multimedia, that you can use and implement for creating awesome websites for anyone. They provide also interactivity that can be added to static web pages thereby making them dynamic.
 - Qualitative Assessment:
