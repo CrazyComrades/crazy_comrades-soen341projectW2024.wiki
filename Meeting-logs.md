@@ -16,7 +16,12 @@ Meeting details:
 Created team gmail and team Github.
 Familiarize with each team member	 
 Learning who's good at doing what.	 
-Vague idea of who will have what role in the team.	 
+Vague idea of who will have what role in the team.
+
+Main points of the meeting: 
+
+Discussed about which platform to use for Front End and Back End.
+Begin team role division.	 
 
 
 
@@ -43,6 +48,9 @@ Get Familiar with React Get Familiar with Javascript
 Understand Git and how to use it	 
 Create the wiki and subfolders Brainstorm	
 
+Main points of the meeting: 
+Start Sprint 1. Learn how to officially set up and put the team GitHub in the correct format.
+Start making the team's wiki page and update the Read me page so that it meets the sprint 1 requirement.
 
 
 ### CrazyRussianComrades_Sprint1_Meeting3_9_Feb_2024 ###
@@ -60,7 +68,7 @@ Meeting duration: 2 hr
 
 Meeting Details:
 
-Demo to TA the Sprint 1. Continue working on Team GitHub page and repositories.
+Demo the team GitHub to TA the Sprint 1. Continue working on and finalize the Team GitHub wiki page and repositories.
 
 
 
