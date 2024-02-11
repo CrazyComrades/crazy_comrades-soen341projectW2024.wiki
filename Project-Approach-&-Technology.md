@@ -120,42 +120,20 @@ As a framework, Bootstrap includes the basics for responsive web development, so
 
 ## 5. Security Considerations
  
-**- Backend Security Considerations:**
-1. Authentication and Authorization:
-   - Implement secure authentication mechanisms such as OAuth, JWT (JSON Web Tokens), or session-based authentication.
-   - Enforce proper authorization to ensure that users only have access to resources they are authorized to access.
-2. Input Validation and Sanitization:
-   - Validate and sanitize user inputs to prevent injection attacks such as SQL injection, XSS (Cross-Site Scripting), and CSRF (Cross-Site Request Forgery).
-   - Utilize input validation libraries or frameworks to ensure data integrity.
-3. Data Encryption:
-   - Encrypt sensitive data both at rest and in transit using strong encryption algorithms (e.g., AES) and secure communication protocols (e.g., HTTPS).
-4. Secure Configuration:
-   - Configure server environments securely, including firewall settings, access controls, and service configurations.
-   - Regularly update and patch software and libraries to address known vulnerabilities.
-5. Rate Limiting and Throttling:
-   - Implement rate limiting and throttling mechanisms to prevent abuse, brute-force attacks, and denial-of-service (DoS) attacks.
-6.  Logging and Monitoring:
-     - Log security-related events and monitor system logs for suspicious activities.
-     - Utilize intrusion detection systems (IDS) and intrusion prevention systems (IPS) to detect and mitigate security threats in real-time.
 
-**- Frontend Security Considerations:**
-1. Cross-Site Scripting (XSS) Prevention:
-   - Sanitize and validate user inputs to prevent XSS attacks.
-   - Utilize Content Security Policy (CSP) headers to restrict the sources from which resources can be loaded.
-2. Cross-Site Request Forgery (CSRF) Protection:
-   - Implement CSRF tokens to validate and verify the authenticity of requests originating from the frontend.
-3. Content Security:
-   - Serve content over HTTPS to encrypt data transmitted between the client and server.
-   - Avoid embedding sensitive information, such as API keys, directly in client-side code.
-4. Secure Authentication:
-   - Use secure authentication protocols such as OAuth or OpenID Connect for single sign-on (SSO) functionality.
-   - Implement multi-factor authentication (MFA) for additional security layers.
-5. Client-Side Validation:
-   - Implement client-side validation to provide immediate feedback to users and reduce the likelihood of submitting malicious data.
-6. Secure Communication with APIs:
-   - Ensure that API requests are made securely over HTTPS.
-   - Utilize authentication mechanisms such as API keys or tokens to authenticate requests to backend APIs.
- 
+1. Basic HTTP authentication: 
+   - Use the built-in HTTP authentication mechanisms provided by web servers
+2. Password hashing:
+   - Implement using libraries or frameworks that provide simple APIs for password hashing functions.
+3. Token-based authentication:
+   - Use libraries or middleware that handle token generation and validation
+4. Session-based authentication:
+   - Use the built-in support for session management, making it easier to implement session-based authentication.
+5. JSON/Ajax Support:
+   - Enable support for JSON data exchange and Ajax requests, which can be achieved through libraries or frameworks that handle JSON parsing and AJAX requests.
+6.  Use of 'social'/OAuth for authentication:
+     -  Integrate OAuth libraries or SDKs provided by these providers.
+
 ## 6. Conclusion
  
 - Summarize the chosen project approach and technology stack,
