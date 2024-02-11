@@ -136,6 +136,5 @@ As a framework, Bootstrap includes the basics for responsive web development, so
 
 ## 6. Conclusion
  
-- Summarize the chosen project approach and technology stack,
-highlighting key reasons for the selections.
+The project adopts the Agile methodology to make use of the iterative development strategy, allowing for continuous improvements based on feedback. The technology stack chosen includes Flask for backend development, while HTLM will be complemented by Bootstrap for the frontend part of the operation. Informal communication will be made through Discord while the results of these meetings will be displayed on GitHub. Security measures will ensure user data protection and the authentication integrity.
  
