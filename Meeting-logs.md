@@ -10,6 +10,9 @@ Attendees + Student ID:
  	Yazid Dawiss	40092814	 
 
 Meeting duration: 1 hr
+Meeting mode: in-person
+Meeting start time: 2:45pm
+
 
 Meeting details: 
 
@@ -24,6 +27,8 @@ Discussed about which platform to use for Front End and Back End.
 Begin team role division.	 
 
 
+Next step: 
+Learn how to use GitHub for projects, create required GitHub wiki page.
 
 
 ### CrazyRussianComrades_Sprint1_Meeting2_2_Feb_2024 ### 
@@ -53,6 +58,10 @@ Start Sprint 1. Learn how to officially set up and put the team GitHub in the co
 Start making the team's wiki page and update the Read me page so that it meets the sprint 1 requirement.
 
 
+Next step: 
+Prepare for demo, finalize Github page for demo.
+
+
 ### CrazyRussianComrades_Sprint1_Meeting3_9_Feb_2024 ###
 
 Attendees + Student ID: 
@@ -69,6 +78,9 @@ Meeting duration: 2 hr
 Meeting Details:
 
 Demo the team GitHub to TA the Sprint 1. Continue working on and finalize the Team GitHub wiki page and repositories.
+
+Next step:
+Finalize Github page for Sprint 1 submission
 
 
 
