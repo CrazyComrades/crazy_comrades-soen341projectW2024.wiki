@@ -124,3 +124,22 @@ Mohamed got the database going and implemented navigation bar and created the ca
 
 Next step: 
 Demo the website for the TA. Wait for TA's feedback to know what's missing.
+
+### CrazyRussianComrades_Sprint2_Meeting6_8_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 30 min
+
+Meeting details: 
+Demo to the TA.
+
+Next up: 
+Focus on the documentation.
