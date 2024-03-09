@@ -83,8 +83,44 @@ Next step:
 Finalize Github page for Sprint 1 submission
 
 
+### CrazyRussianComrades_Sprint2_Meeting4_23_Feb_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	 
+
+Meeting duration: 2 hr
+
+Meeting Details:
+
+Ba Nam and Yazid worked on Front End side of the webpage for the entirety of the meeting. Ba Nam got the webpage layout going. Mohamed, Steven, Andrew and David studied how to set up a database for the entirety of the meeting.
+
+Next step:
+
+Set up the navigation bar, add car selection menu.
+
+### CrazyRussianComrades_Sprint2_Meeting5_6_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	 
 
 
- 
+Meeting Duration: 2hrs
 
- 
+Meeting details:
+
+Mohamed got the database going and implemented navigation bar and created the car selection menu during the entire meeting time. The rest of the team wrote test cases, acceptance tests. 
+
+Next step: 
+Demo the website for the TA. Wait for TA's feedback to know what's missing.
