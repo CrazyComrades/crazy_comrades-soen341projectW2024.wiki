@@ -1,9 +1,3 @@
-****User
-
-
-
-****Candidate
-
-
-
-****Admin Panel
+User
+Candidate
+Admin Panel
