@@ -1,5 +1,9 @@
-User
+****User
 
-/api/signup
 
-/api/edit-user/:id
+
+****Candidate
+
+
+
+****Admin Panel
