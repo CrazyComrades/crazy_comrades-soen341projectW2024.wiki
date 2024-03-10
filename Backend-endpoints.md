@@ -1,3 +1,3 @@
 User <br>
-Candidate
-Admin Panel
+Candidate <br>
+Admin Panel <br>
