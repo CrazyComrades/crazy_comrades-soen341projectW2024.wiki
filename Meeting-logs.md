@@ -143,3 +143,98 @@ Demo to the TA.
 
 Next up: 
 Focus on the documentation.
+
+### CrazyRussianComrades_Sprint3_Meeting7_11_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+Mohammed, Yazid and Andrew worked on the Home Page UI for the entire duration of the meeting. Ba Nam, Steven, David worked on the backend programming for the entire duration of the meeting.
+
+Next up: 
+Get the function of finding Branch working.
+
+### CrazyRussianComrades_Sprint3_Meeting8_13_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+Mohammed, Yazid and Andrew worked on the Find a Branch UI for the entire duration of the meeting. Ba Nam, Steven, David worked on maintaining the pipeline the backend programming for the entire duration of the meeting.
+
+Next up: 
+Work on the search for car function
+
+### CrazyRussianComrades_Sprint3_Meeting9_14_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+Mohammed, Yazid and Ba Nam worked on the Search for Car function UI and database for the entire duration of the meeting. Andrew , Steven, David worked on the writing acceptance tests for the entire duration of the meeting.
+
+Next up: 
+Get the page to show the car's details.
+
+### CrazyRussianComrades_Sprint3_Meeting10_18_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+Mohammed, Yazid and David worked on cleaning the database, get the page to show car details and fixing issues that occurred for the entire duration of the meeting. Andrew , Steven, Ba Nam worked on the writing acceptance tests and user stories for the entire duration of the meeting.
+
+Next up: 
+Update and continue to maintain the Continuous Integration pipeline.
+
+### CrazyRussianComrades_Sprint3_Meeting11_20_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+Mohammed, Yazid and Steven worked on cleaning the database, get the page to show car details and fixing issues that occurred for the entire duration of the meeting. Andrew , David, Ba Nam worked on the writing acceptance tests and user stories for the entire duration of the meeting.
+
+Next up: 
+Demo to the TA
