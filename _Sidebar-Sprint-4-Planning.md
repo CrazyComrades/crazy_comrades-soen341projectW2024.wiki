@@ -3,7 +3,7 @@
 -Define feature requirements and functionality. <br>
 -Break down tasks for implementation. <br>
 
-**Data Collection and Processing **<br>
+Data Collection and Processing <br>
 
 -Set up data collection mechanism. <br>
 -Parse and clean sales data. <br>
