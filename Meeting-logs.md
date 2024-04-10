@@ -238,3 +238,79 @@ Mohammed, Yazid and Steven worked on cleaning the database, get the page to show
 
 Next up: 
 Demo to the TA
+
+### CrazyRussianComrades_Sprint4_Meeting12_22_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+Mohammed, Yazid and Steven worked on UI of the unique feature, get the page to show month sales trend and fixing issues that occurred for the entire duration of the meeting. Andrew , David, Ba Nam worked on the writing acceptance tests and user stories for the entire duration of the meeting.
+
+Next up: 
+Work on getting the database data for trend analysis.
+
+### CrazyRussianComrades_Sprint4_Meeting13_28_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+Mohammed, Yazid and Ba Nam worked on cleaning the database, get the page to show monthly trend and fixing issues that occurred for the entire duration of the meeting. Andrew , David, Steven worked on the analysis of monthly trend.
+
+Next up: 
+Clean the project
+
+### CrazyRussianComrades_Sprint4_Meeting14_4_Apr_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+All members work on cleaning the project, cleaning database, get the project running smoothly.
+
+Next up: 
+Work on the presentation.
+
+### CrazyRussianComrades_Sprint4_Meeting13_28_Mar_2024 ###
+
+Attendees + Student ID: 
+
+        Ba Nam Nguyen	40163445	
+ 	Mohamed Mrizek	40234343	
+ 	Steven Tran	40211695	
+ 	Andrew Keleny	40167162		 
+ 	David Girma	40208764	 	 
+ 	Yazid Dawiss	40092814	
+
+Meeting duration: 3 hrs
+
+Meeting details: 
+All members work on the presentation slides.
+
+Next up: 
+Get ready to present
